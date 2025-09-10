@@ -1,0 +1,71 @@
+<html>
+    <head>
+        <title>Coding World</title>
+    </head>
+
+    <style>
+        header{
+            font-size: 34px;
+        }
+        form{
+            border: 2px solid blueviolet;
+            width: 410px;
+        }
+        button{
+            border-radius: 30px;
+            background-color: blueviolet;
+            color: white;
+        }
+        .inp{
+            float: right;
+            width: 300px;
+            height: 26px;
+        }
+        input{
+            font-size: 16px;
+        }
+    </style>
+
+    <body>
+        <center>
+            <header><b>Course Registration Form</b></header>
+            <form action="submit.html">
+                <br><br>
+                <label>First Name :</label>
+                <input type="text" required class="inp">
+                <br><br>
+                <label>Last Name :</label>
+                <input type="text" required class="inp">
+                <br><br>
+                <label>Parent Name :</label>
+                <input type="text" placeholder="Father/Mother" required class="inp">
+                <br><br>
+                <label>Mobile :</label>
+                <input type="text" required class="inp">
+                <br><br>
+                <label>Email :</label>
+                <input type="email" placeholder="xyz@gmail.com" required class="inp">
+                <br><br>
+                <label>Course Type :</label>
+                <select>
+                    <option>Placement Program</option>
+                    <option>Regular</option>
+                </select>
+                <br><br>
+                <label>Technology :</label>
+                <input type="radio" required>
+                <label style="font-size: 16px;">Java</label>
+                <input type="radio" required>
+                <label style="font-size: 16px;">.NET</label>
+                <br><br>
+                <label>Date :</label>
+                <input type="date" required>
+                <br><br>
+                <button>Submit</button>
+                <br>
+                <p style="font-size: 12px;">(Click On Submit Button To Complete Registration)</p>
+                <br>
+            </form>
+        </center>
+    </body>
+</html>
